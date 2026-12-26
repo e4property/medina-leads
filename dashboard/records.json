@@ -59,7 +59,14 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T18:08:52Z",
+  "arv_estimate": 119000,
+  "arv_status": "SOLD",
+  "arv_sqft": 1056,
+  "arv_fetched_at": "2026-12-26T18:08:52Z"
  },
  {
   "doc_number": "MD-26-000216",
@@ -90,7 +97,14 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T18:09:05Z",
+  "arv_estimate": 325500,
+  "arv_status": "SOLD",
+  "arv_sqft": 1600,
+  "arv_fetched_at": "2026-12-26T18:09:05Z"
  },
  {
   "doc_number": "MD-26-000218",
@@ -152,7 +166,14 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T17:11:25Z",
+  "arv_estimate": 456143,
+  "arv_status": "SOLD",
+  "arv_sqft": 2800,
+  "arv_fetched_at": "2026-12-26T17:11:25Z"
  },
  {
   "doc_number": "MD-26-000231",
@@ -183,7 +204,10 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T17:11:28Z"
  },
  {
   "doc_number": "MD-26-000232",
@@ -214,7 +238,10 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T17:11:31Z"
  },
  {
   "doc_number": "MD-26-000233",
@@ -245,7 +272,14 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T17:11:34Z",
+  "arv_estimate": 138900,
+  "arv_status": "SOLD",
+  "arv_sqft": 784,
+  "arv_fetched_at": "2026-12-26T17:11:34Z"
  },
  {
   "doc_number": "MD-26-000234",
@@ -276,7 +310,10 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T17:11:37Z"
  },
  {
   "doc_number": "MD-26-000235",
@@ -369,7 +406,14 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T17:12:39Z",
+  "arv_estimate": 203400,
+  "arv_status": "SOLD",
+  "arv_sqft": 1792,
+  "arv_fetched_at": "2026-12-26T17:12:39Z"
  },
  {
   "doc_number": "MD-26-000239",
@@ -400,7 +444,14 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T17:12:42Z",
+  "arv_estimate": 234400,
+  "arv_status": "SOLD",
+  "arv_sqft": 1462,
+  "arv_fetched_at": "2026-12-26T17:12:42Z"
  },
  {
   "doc_number": "MD-26-000242",
@@ -462,7 +513,10 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "OFF_MARKET",
+  "on_market_checked_at": "2026-12-26T17:12:45Z"
  },
  {
   "doc_number": "MD-26-000245",
@@ -524,7 +578,14 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T17:13:02Z",
+  "arv_estimate": 115000,
+  "arv_status": "SOLD",
+  "arv_sqft": null,
+  "arv_fetched_at": "2026-12-26T17:13:02Z"
  },
  {
   "doc_number": "MD-26-000247",
@@ -555,7 +616,14 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "OFF_MARKET",
+  "on_market_checked_at": "2026-12-26T17:13:05Z",
+  "arv_estimate": 187100,
+  "arv_status": "OFF_MARKET",
+  "arv_sqft": 1140,
+  "arv_fetched_at": "2026-12-26T17:13:05Z"
  },
  {
   "doc_number": "MD-26-000220",
@@ -650,7 +718,14 @@
   "flags": [
    "NEW"
   ],
-  "score": 8
+  "score": 8,
+  "on_market": false,
+  "on_market_status": "SOLD",
+  "on_market_checked_at": "2026-12-26T17:13:08Z",
+  "arv_estimate": 345000,
+  "arv_status": "SOLD",
+  "arv_sqft": 2678,
+  "arv_fetched_at": "2026-12-26T17:13:08Z"
  },
  {
   "doc_number": "MD-26-000215",
